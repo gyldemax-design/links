@@ -474,7 +474,7 @@
             window.fbq('track', 'Lead', { content_name: 'Lei Lucas Escolas', content_category: section });
           } catch (e) {}
         }
-        const fullText = `${message}${getUtmTag()}`;
+        const fullText = message;
         const url = `https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(fullText)}`;
         window.open(url, '_blank', 'noopener,noreferrer');
       }

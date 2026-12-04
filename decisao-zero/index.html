@@ -415,7 +415,7 @@
             window.fbq('track', 'Lead', { content_name: 'Imersao Decisao Zero', content_category: section });
           } catch (e) {}
         }
-        const fullText = `${message}${getUtmTag()}`;
+        const fullText = message;
         window.open(`https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(fullText)}`, '_blank', 'noopener,noreferrer');
       }
 
