@@ -401,7 +401,7 @@
             window.fbq('track', 'Lead', { content_name: 'Treinamentos In Company', content_category: section });
           } catch (e) {}
         }
-        const fullText = `${message}\n\n(${SITE_TAG} • Seção: ${section})${getUtmTag()}`;
+        const fullText = `${message}${getUtmTag()}`;
         window.open(`https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(fullText)}`, '_blank', 'noopener,noreferrer');
       }
 
